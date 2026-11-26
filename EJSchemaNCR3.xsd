@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <!-- ===================================================== -->
+  <!-- Generic reusable types                                -->
+  <!-- ===================================================== -->
+
+  <xs:complexType name="SimpleTextType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string"/>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="CassetteType">
+    <xs:sequence>
+      <xs:element name="CurrentTotal" type="xs:string" minOccurs="0"/>
+      <xs:element name="DispensedTotal" type="xs:string" minOccurs="0"/>
+      <xs:element name="RejectedTotal" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="ChequeType">
+    <xs:sequence>
+      <xs:element name="ItemId" type="xs:string" minOccurs="0"/>
+      <xs:element name="CheckAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="ChequeAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="Codeline" type="xs:string" minOccurs="0"/>
+      <xs:element name="FrontImage" type="xs:string" minOccurs="0"/>
+      <xs:element name="RearImage" type="xs:string" minOccurs="0"/>
+      <xs:element name="FrontImageFilename" type="xs:string" minOccurs="0"/>
+      <xs:element name="RearImageFilename" type="xs:string" minOccurs="0"/>
+      <xs:element name="RejectReason" type="xs:string" minOccurs="0"/>
+      <xs:element name="RefuseReason" type="xs:string" minOccurs="0"/>
+      <xs:element name="CourtesyAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="CourtesyAmountConfidenceLevel" type="xs:string" minOccurs="0"/>
+      <xs:element name="LegalAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="LegalAmountConfidenceLevel" type="xs:string" minOccurs="0"/>
+      <xs:element name="ConsumerEnteredAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="ChequeNumber" type="xs:string" minOccurs="0"/>
+      <xs:element name="ChequeValidity" type="xs:string" minOccurs="0"/>
+      <xs:element name="ChequeDisputeReference" type="xs:string" minOccurs="0"/>
+      <xs:element name="XFSIdentifier" type="xs:string" minOccurs="0"/>
+      <xs:element name="Currency" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="ChequesType">
+    <xs:sequence>
+      <xs:element name="Check" type="ChequeType" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="Cheque" type="ChequeType" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- ===================================================== -->
+  <!-- HostData                                              -->
+  <!-- ===================================================== -->
+
+  <xs:complexType name="HostDataType">
+    <xs:sequence>
+      <xs:element name="HostDate" type="xs:string" minOccurs="0"/>
+      <xs:element name="HostTime" type="xs:string" minOccurs="0"/>
+      <xs:element name="TermID" type="xs:string" minOccurs="0"/>
+
+      <xs:any minOccurs="0"
+              maxOccurs="unbounded"
+              processContents="lax"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- ===================================================== -->
+  <!-- Supervisor                                            -->
+  <!-- ===================================================== -->
+
+  <xs:complexType name="SupervisorType">
+    <xs:sequence>
+      <xs:element name="TermID" type="xs:string" minOccurs="0"/>
+      <xs:element name="SupervisorDate" type="xs:string" minOccurs="0"/>
+      <xs:element name="SupervisorTime" type="xs:string" minOccurs="0"/>
+      <xs:element name="SequenceNumber" type="xs:string" minOccurs="0"/>
+      <xs:element name="EventName" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="CheckDepositCount" type="xs:string" minOccurs="0"/>
+      <xs:element name="CheckDepositAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="CashDepositAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="CashDepositCount" type="xs:string" minOccurs="0"/>
+      <xs:element name="CardsCount" type="xs:string" minOccurs="0"/>
+      <xs:element name="MaxCardsCount" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="CashDispenser-Cassete1" type="CassetteType" minOccurs="0"/>
+      <xs:element name="CashDispenser-Cassete2" type="CassetteType" minOccurs="0"/>
+      <xs:element name="CashDispenser-Cassete3" type="CassetteType" minOccurs="0"/>
+      <xs:element name="CashDispenser-Cassete4" type="CassetteType" minOccurs="0"/>
+
+      <xs:element name="LastUpdateDateTime" type="xs:string" minOccurs="0"/>
+
+      <xs:any minOccurs="0"
+              maxOccurs="unbounded"
+              processContents="lax"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- ===================================================== -->
+  <!-- Device Event                                          -->
+  <!-- ===================================================== -->
+
+  <xs:complexType name="DeviceEventType">
+    <xs:sequence>
+      <xs:element name="EventName" type="xs:string" minOccurs="0"/>
+      <xs:element name="TermID" type="xs:string" minOccurs="0"/>
+      <xs:element name="DeviceEventDate" type="xs:string" minOccurs="0"/>
+      <xs:element name="DeviceEventTime" type="xs:string" minOccurs="0"/>
+      <xs:element name="SequenceNumber" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="CashAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="CheckAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="TotalChequeAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="TotalCashAmount" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="NumberOfCash" type="xs:string" minOccurs="0"/>
+      <xs:element name="NumberOfCheques" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="Cash" minOccurs="0"/>
+      <xs:element name="Cheques" type="ChequesType" minOccurs="0"/>
+
+      <xs:any minOccurs="0"
+              maxOccurs="unbounded"
+              processContents="lax"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- ===================================================== -->
+  <!-- Transaction                                           -->
+  <!-- ===================================================== -->
+
+  <xs:complexType name="TransType">
+    <xs:sequence>
+
+      <xs:element name="Transaction-Started" minOccurs="0"/>
+      <xs:element name="Transaction-End" minOccurs="0"/>
+
+      <xs:element name="SessionSupplier" type="xs:string" minOccurs="0"/>
+      <xs:element name="SessionSupplierType" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="CardTaken" minOccurs="0"/>
+      <xs:element name="HostData" type="HostDataType" minOccurs="0" maxOccurs="unbounded"/>
+
+      <xs:element name="TransactionName" type="xs:string" minOccurs="0"/>
+      <xs:element name="TermSeq" type="xs:string" minOccurs="0"/>
+      <xs:element name="TermID" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="Date" type="xs:string" minOccurs="0"/>
+      <xs:element name="Time" type="xs:string" minOccurs="0"/>
+      <xs:element name="TransactionTime" type="xs:string" minOccurs="0"/>
+      <xs:element name="TransactionTimeStamp" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="TransactionResult" type="xs:string" minOccurs="0"/>
+      <xs:element name="AuthorisationState" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="CardNumber" type="xs:string" minOccurs="0"/>
+      <xs:element name="PAN" type="xs:string" minOccurs="0"/>
+      <xs:element name="AID" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="AccountType" type="xs:string" minOccurs="0"/>
+      <xs:element name="SourceAccount" type="xs:string" minOccurs="0"/>
+      <xs:element name="DestinationAccount" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="WithdrawalAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="DepositAmount" type="xs:string" minOccurs="0"/>
+      <xs:element name="Amount" type="xs:string" minOccurs="0"/>
+      <xs:element name="AmountDispensed" type="xs:string" minOccurs="0"/>
+      <xs:element name="AmountAuthorised" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="ResponseCode" type="xs:string" minOccurs="0"/>
+      <xs:element name="DisputeStatus" type="xs:string" minOccurs="0"/>
+
+      <xs:element name="ReceiptRequested" type="xs:string" minOccurs="0"/>
+      <xs:element name="ReceiptPosition" type="xs:string" minOccurs="0"/>
+
+      <xs:any minOccurs="0"
+              maxOccurs="unbounded"
+              processContents="lax"/>
+
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- ===================================================== -->
+  <!-- Boot / Power                                          -->
+  <!-- ===================================================== -->
+
+  <xs:complexType name="BootUpType">
+    <xs:sequence>
+      <xs:element name="EventName" type="xs:string" minOccurs="0"/>
+      <xs:element name="DeviceEventDate" type="xs:string" minOccurs="0"/>
+      <xs:element name="DeviceEventTime" type="xs:string" minOccurs="0"/>
+      <xs:element name="TermID" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="PowerUpType">
+    <xs:sequence>
+      <xs:element name="EventName" type="xs:string" minOccurs="0"/>
+      <xs:element name="DeviceEventDate" type="xs:string" minOccurs="0"/>
+      <xs:element name="DeviceEventTime" type="xs:string" minOccurs="0"/>
+      <xs:element name="TermID" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- ===================================================== -->
+  <!-- Root                                                  -->
+  <!-- ===================================================== -->
+
+  <xs:element name="NCREJ">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+
+        <xs:element name="Supervisor" type="SupervisorType"/>
+        <xs:element name="HostData" type="HostDataType"/>
+        <xs:element name="Trans" type="TransType"/>
+        <xs:element name="DeviceEvent" type="DeviceEventType"/>
+        <xs:element name="BootUp" type="BootUpType"/>
+        <xs:element name="PowerUp" type="PowerUpType"/>
+
+        <xs:element name="CardInserted"/>
+        <xs:element name="CardEjected"/>
+        <xs:element name="CardTaken"/>
+
+        <xs:element name="SessionSupplier" type="xs:string"/>
+        <xs:element name="SessionSupplierType" type="xs:string"/>
+
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
