@@ -1,0 +1,3145 @@
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>08:58:02.873</SupervisorTime>
+    <SequenceNumber>817</SequenceNumber>
+    <EventName>SUPERVISOR ENTRY</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>08:58:19.667</SupervisorTime>
+    <SequenceNumber>823</SequenceNumber>
+    <EventName>SYSTEM SHUTDOWN</EventName>
+  </Supervisor>  <BootUp>
+    <EventName>Bootup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>09:05:56</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </BootUp>  <BootUp>
+    <EventName>Bootup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>09:05:56</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </BootUp>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:08:58.693</SupervisorTime>
+    <SequenceNumber>848</SequenceNumber>
+    <EventName>SUPERVISOR ENTRY</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:11:25.950</SupervisorTime>
+    <SequenceNumber>872</SequenceNumber>
+    <EventName>TEST CASH DISPENSER - EXIT</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:12:52.243</SupervisorTime>
+    <SequenceNumber>874</SequenceNumber>
+    <EventName>EXIT SUPERVISOR-TEST DEVICES</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:13:40.723</SupervisorTime>
+    <SequenceNumber>882</SequenceNumber>
+    <EventName>SUPERVISOR EXIT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:13:40.753</SupervisorTime>
+    <SequenceNumber>885</SequenceNumber>
+    <EventName>GoInService</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:13:49.130</SupervisorTime>
+    <SequenceNumber>893</SequenceNumber>
+    <EventName>SUPERVISOR ENTRY</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:14:00.407</SupervisorTime>
+    <SequenceNumber>899</SequenceNumber>
+    <EventName>ENTER HOST SETTLEMENT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:14:00.433</SupervisorTime>
+    <SequenceNumber>901</SequenceNumber>
+    <EventName>VERIFY PIN ON HOST SETTLEMENT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:14:08.593</SupervisorTime>
+    <SequenceNumber>905</SequenceNumber>
+    <EventName>INTERIM TOTALS</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:14:58.417</SupervisorTime>
+    <SequenceNumber>908</SequenceNumber>
+    <EventName>INTERIM TOTALS</EventName>
+  </Supervisor>
+  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>09:15:00</HostTime>
+    <TermID>AN1234</TermID>
+    <Line00>11/25/26 09:15:40</Line00>
+    <Line01>AN1234</Line01>
+    <Line02>C1 STR $0</Line02>
+    <Line03>C1 INC $0 OUT $0</Line03>
+    <Line04>C1 DEC $0 END $0</Line04>
+    <Line05>C2 STR $0</Line05>
+    <Line06>C2 INC $0 OUT $0</Line06>
+    <Line07>C2 DEC $0 END $0</Line07>
+    <Line08>C3 STR $0</Line08>
+    <Line09>C3 INC $0 OUT $0</Line09>
+    <Line10>C3 DEC $0 END $0</Line10>
+    <Line11>C4 STR $0</Line11>
+    <Line12>C4 INC $0 OUT $0</Line12>
+    <Line13>C4 DEC $0 END $0</Line13>
+    <Line14>ADMIN: SUB ON-US FOREIGN</Line14>
+    <Line15>---- OUT 0.00 0.00</Line15>
+    <Line16>0 DEP 0.00 0.00</Line16>
+    <Line17>0 PAY-E 0.00 0.00</Line17>
+    <Line18>---- PAY-F 0.00 0.00</Line18>
+    <Line19>0 ENVEL 0 CARDS</Line19>
+    <Line20>0 CDEP 0.00</Line20>
+  </HostData>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:15:04.997</SupervisorTime>
+    <SequenceNumber>911</SequenceNumber>
+    <EventName>INFORMATION SCREEN</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:15:29.877</SupervisorTime>
+    <SequenceNumber>913</SequenceNumber>
+    <EventName>REPLENISH CASH</EventName>
+  </Supervisor>
+  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>09:15:31</HostTime>
+    <TermID>AN1234</TermID>
+    <Line00>11/25/26 09:16:11</Line00>
+    <Line01>AN1234</Line01>
+    <Line02>C1 STR $0</Line02>
+    <Line03>C1 INC $0 OUT $0</Line03>
+    <Line04>C1 DEC $0 END $0</Line04>
+    <Line05>C2 STR $0</Line05>
+    <Line06>C2 INC $0 OUT $0</Line06>
+    <Line07>C2 DEC $0 END $0</Line07>
+    <Line08>C3 STR $0</Line08>
+    <Line09>C3 INC $0 OUT $0</Line09>
+    <Line10>C3 DEC $0 END $0</Line10>
+    <Line11>C4 STR $0</Line11>
+    <Line12>C4 INC $0 OUT $0</Line12>
+    <Line13>C4 DEC $0 END $0</Line13>
+    <Line14>ADMIN: BAL ON-US FOREIGN</Line14>
+    <Line15>---- OUT 0.00 0.00</Line15>
+    <Line16>0 DEP 0.00 0.00</Line16>
+    <Line17>0 PAY-E 0.00 0.00</Line17>
+    <Line18>---- PAY-F 0.00 0.00</Line18>
+    <Line19>0 ENVEL 0 CARDS</Line19>
+    <Line20>0 CDEP 0.00</Line20>
+  </HostData>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:15:49.873</SupervisorTime>
+    <SequenceNumber>916</SequenceNumber>
+    <EventName>INTERIM TOTALS</EventName>
+  </Supervisor>
+  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>09:15:51</HostTime>
+    <TermID>AN1234</TermID>
+    <Line00>11/25/26 09:16:31</Line00>
+    <Line01>AN1234</Line01>
+    <Line02>C1 STR $0</Line02>
+    <Line03>C1 INC $0 OUT $0</Line03>
+    <Line04>C1 DEC $0 END $0</Line04>
+    <Line05>C2 STR $0</Line05>
+    <Line06>C2 INC $0 OUT $0</Line06>
+    <Line07>C2 DEC $0 END $0</Line07>
+    <Line08>C3 STR $0</Line08>
+    <Line09>C3 INC $0 OUT $0</Line09>
+    <Line10>C3 DEC $0 END $0</Line10>
+    <Line11>C4 STR $0</Line11>
+    <Line12>C4 INC $0 OUT $0</Line12>
+    <Line13>C4 DEC $0 END $0</Line13>
+    <Line14>ADMIN: SUB ON-US FOREIGN</Line14>
+    <Line15>---- OUT 0.00 0.00</Line15>
+    <Line16>0 DEP 0.00 0.00</Line16>
+    <Line17>0 PAY-E 0.00 0.00</Line17>
+    <Line18>---- PAY-F 0.00 0.00</Line18>
+    <Line19>0 ENVEL 0 CARDS</Line19>
+    <Line20>0 CDEP 0.00</Line20>
+  </HostData>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:15:55.390</SupervisorTime>
+    <SequenceNumber>919</SequenceNumber>
+    <EventName>INFORMATION SCREEN</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:16:00.930</SupervisorTime>
+    <SequenceNumber>921</SequenceNumber>
+    <EventName>ADDCASH - CHAINED</EventName>
+  </Supervisor>  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>09:16:51</HostTime>
+    <Line00>11/25/26 09:17:31</Line00>
+    <Line01>AN1234</Line01>
+    <Line02>C1 STR $0</Line02>
+    <Line03>C1 INC $40000 OUT $0</Line03>
+    <Line04>C1 DEC $0 END $40000</Line04>
+    <Line05>C2 STR $0</Line05>
+    <Line06>C2 INC $0 OUT $0</Line06>
+    <Line07>C2 DEC $0 END $0</Line07>
+    <Line08>C3 STR $0</Line08>
+    <Line09>C3 INC $0 OUT $0</Line09>
+    <Line10>C3 DEC $0 END $0</Line10>
+    <Line11>C4 STR $0</Line11>
+    <Line12>C4 INC $0 OUT $0</Line12>
+    <Line13>C4 DEC $0 END $0</Line13>
+    <Line14>ADMIN: ADJ ON-US FOREIGN</Line14>
+    <Line15>---- OUT 0.00 0.00</Line15>
+    <Line16>0 DEP 0.00 0.00</Line16>
+    <Line17>0 PAY-E 0.00 0.00</Line17>
+    <Line18>---- PAY-F 0.00 0.00</Line18>
+    <Line19>0 ENVEL 0 CARDS</Line19>
+    <Line20>0 CDEP 0.00</Line20>
+  </HostData>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:17:06.257</SupervisorTime>
+    <SequenceNumber>925</SequenceNumber>
+    <EventName>ADDCASH - CHAINED</EventName>
+  </Supervisor>  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>09:17:39</HostTime>
+    <Line00>11/25/26 09:18:19</Line00>
+    <Line01>AN1234</Line01>
+    <Line02>C1 STR $0</Line02>
+    <Line03>C1 INC $40000 OUT $0</Line03>
+    <Line04>C1 DEC $0 END $40000</Line04>
+    <Line05>C2 STR $0</Line05>
+    <Line06>C2 INC $40000 OUT $0</Line06>
+    <Line07>C2 DEC $0 END $40000</Line07>
+    <Line08>C3 STR $0</Line08>
+    <Line09>C3 INC $0 OUT $0</Line09>
+    <Line10>C3 DEC $0 END $0</Line10>
+    <Line11>C4 STR $0</Line11>
+    <Line12>C4 INC $0 OUT $0</Line12>
+    <Line13>C4 DEC $0 END $0</Line13>
+    <Line14>ADMIN: ADJ ON-US FOREIGN</Line14>
+    <Line15>---- OUT 0.00 0.00</Line15>
+    <Line16>0 DEP 0.00 0.00</Line16>
+    <Line17>0 PAY-E 0.00 0.00</Line17>
+    <Line18>---- PAY-F 0.00 0.00</Line18>
+    <Line19>0 ENVEL 0 CARDS</Line19>
+    <Line20>0 CDEP 0.00</Line20>
+  </HostData>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:17:48.380</SupervisorTime>
+    <SequenceNumber>929</SequenceNumber>
+    <EventName>ADDCASH - CHAINED</EventName>
+  </Supervisor>
+  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>09:18:04</HostTime>
+    <TermID>AN1234</TermID>
+    <Line00>11/25/26 09:18:45</Line00>
+    <Line01>AN1234</Line01>
+    <Line02>C1 STR $0</Line02>
+    <Line03>C1 INC $40000 OUT $0</Line03>
+    <Line04>C1 DEC $0 END $40000</Line04>
+    <Line05>C2 STR $0</Line05>
+    <Line06>C2 INC $40000 OUT $0</Line06>
+    <Line07>C2 DEC $0 END $40000</Line07>
+    <Line08>C3 STR $0</Line08>
+    <Line09>C3 INC $80000 OUT $0</Line09>
+    <Line10>C3 DEC $0 END $80000</Line10>
+    <Line11>C4 STR $0</Line11>
+    <Line12>C4 INC $0 OUT $0</Line12>
+    <Line13>C4 DEC $0 END $0</Line13>
+    <Line14>ADMIN: ADJ ON-US FOREIGN</Line14>
+    <Line15>---- OUT 0.00 0.00</Line15>
+    <Line16>0 DEP 0.00 0.00</Line16>
+    <Line17>0 PAY-E 0.00 0.00</Line17>
+    <Line18>---- PAY-F 0.00 0.00</Line18>
+    <Line19>0 ENVEL 0 CARDS</Line19>
+    <Line20>0 CDEP 0.00</Line20>
+  </HostData>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:18:14.013</SupervisorTime>
+    <SequenceNumber>933</SequenceNumber>
+    <EventName>ADDCASH - CHAINED</EventName>
+  </Supervisor>  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>09:18:21</HostTime>
+    <Line00>11/25/26 09:19:01</Line00>
+    <Line01>AN1234</Line01>
+    <Line02>C1 STR $0</Line02>
+    <Line03>C1 INC $40000 OUT $0</Line03>
+    <Line04>C1 DEC $0 END $40000</Line04>
+    <Line05>C2 STR $0</Line05>
+    <Line06>C2 INC $40000 OUT $0</Line06>
+    <Line07>C2 DEC $0 END $40000</Line07>
+    <Line08>C3 STR $0</Line08>
+    <Line09>C3 INC $80000 OUT $0</Line09>
+    <Line10>C3 DEC $0 END $80000</Line10>
+    <Line11>C4 STR $0</Line11>
+    <Line12>C4 INC $6000 OUT $0</Line12>
+    <Line13>C4 DEC $0 END $6000</Line13>
+    <Line14>ADMIN: ADJ ON-US FOREIGN</Line14>
+    <Line15>---- OUT 0.00 0.00</Line15>
+    <Line16>0 DEP 0.00 0.00</Line16>
+    <Line17>0 PAY-E 0.00 0.00</Line17>
+    <Line18>---- PAY-F 0.00 0.00</Line18>
+    <Line19>0 ENVEL 0 CARDS</Line19>
+    <Line20>0 CDEP 0.00</Line20>
+  </HostData>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:18:52.713</SupervisorTime>
+    <SequenceNumber>937</SequenceNumber>
+    <EventName>INTERIM TOTALS</EventName>
+  </Supervisor>
+  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>09:18:54</HostTime>
+    <TermID>AN1234</TermID>
+    <Line00>11/25/26 09:19:34</Line00>
+    <Line01>AN1234</Line01>
+    <Line02>C1 STR $0</Line02>
+    <Line03>C1 INC $40000 OUT $0</Line03>
+    <Line04>C1 DEC $0 END $40000</Line04>
+    <Line05>C2 STR $0</Line05>
+    <Line06>C2 INC $40000 OUT $0</Line06>
+    <Line07>C2 DEC $0 END $40000</Line07>
+    <Line08>C3 STR $0</Line08>
+    <Line09>C3 INC $80000 OUT $0</Line09>
+    <Line10>C3 DEC $0 END $80000</Line10>
+    <Line11>C4 STR $0</Line11>
+    <Line12>C4 INC $6000 OUT $0</Line12>
+    <Line13>C4 DEC $0 END $6000</Line13>
+    <Line14>ADMIN: SUB ON-US FOREIGN</Line14>
+    <Line15>---- OUT 0.00 0.00</Line15>
+    <Line16>0 DEP 0.00 0.00</Line16>
+    <Line17>0 PAY-E 0.00 0.00</Line17>
+    <Line18>---- PAY-F 0.00 0.00</Line18>
+    <Line19>0 ENVEL 0 CARDS</Line19>
+    <Line20>0 CDEP 0.00</Line20>
+  </HostData>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:18:58.120</SupervisorTime>
+    <SequenceNumber>940</SequenceNumber>
+    <EventName>INFORMATION SCREEN</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:19:12.217</SupervisorTime>
+    <SequenceNumber>942</SequenceNumber>
+    <EventName>EXIT HOST SETTLEMENT</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:22:16.740</SupervisorTime>
+    <SequenceNumber>957</SequenceNumber>
+    <EventName>EXIT HOST SETTLEMENT</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:34:07.290</SupervisorTime>
+    <SequenceNumber>971</SequenceNumber>
+    <EventName>ENTER HOST SETTLEMENT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:34:07.330</SupervisorTime>
+    <SequenceNumber>973</SequenceNumber>
+    <EventName>VERIFY PIN ON HOST SETTLEMENT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:34:23.907</SupervisorTime>
+    <SequenceNumber>978</SequenceNumber>
+    <EventName>EXIT HOST SETTLEMENT</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:42:24.913</SupervisorTime>
+    <SequenceNumber>988</SequenceNumber>
+    <EventName>LOCAL COUNTS-PRINT COUNTS</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:42:25.093</SupervisorTime>
+    <SequenceNumber>989</SequenceNumber>
+    <EventName>Cash Deposit Media totals</EventName>
+    <CashDispenser-Cassete1>
+      <CurrentTotal> CURRENT: 2,000 x 20 CAD = 40,000 CAD</CurrentTotal>
+      <DispensedTotal> DISPENSED: 0 x 20 CAD =  0 CAD</DispensedTotal>
+      <RejectedTotal> REJECTED: 0 x 20 CAD =  0 CAD</RejectedTotal>
+    </CashDispenser-Cassete1>
+    <CashDispenser-Cassete2>
+      <CurrentTotal> CURRENT: 800 x 50 CAD = 40,000 CAD</CurrentTotal>
+      <DispensedTotal> DISPENSED: 0 x 50 CAD =  0 CAD</DispensedTotal>
+      <RejectedTotal> REJECTED: 0 x 50 CAD =  0 CAD</RejectedTotal>
+    </CashDispenser-Cassete2>
+    <CashDispenser-Cassete3>
+      <CurrentTotal> CURRENT: 800 x 100 CAD = 80,000 CAD</CurrentTotal>
+      <DispensedTotal> DISPENSED: 0 x 100 CAD =  0 CAD</DispensedTotal>
+      <RejectedTotal> REJECTED: 0 x 100 CAD =  0 CAD</RejectedTotal>
+    </CashDispenser-Cassete3>
+    <CashDispenser-Cassete4>
+      <CurrentTotal> CURRENT: 300 x 20 USD = 6,000 USD</CurrentTotal>
+      <DispensedTotal> DISPENSED: 0 x 20 USD =  0 USD</DispensedTotal>
+      <RejectedTotal> REJECTED: 0 x 20 USD =  0 USD</RejectedTotal>
+    </CashDispenser-Cassete4>
+    <LastUpdateDateTime>11/25/2026 9:18:26 AM</LastUpdateDateTime>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:42:27.623</SupervisorTime>
+    <SequenceNumber>992</SequenceNumber>
+    <EventName>Check deposit totals</EventName>
+    <CheckDepositCount>0</CheckDepositCount>
+    <CheckDepositAmount>$0.00</CheckDepositAmount>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:42:27.917</SupervisorTime>
+    <SequenceNumber>995</SequenceNumber>
+    <CashDepositAmount>$0.00</CashDepositAmount>
+    <CashDepositCount>0</CashDepositCount>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:42:28.740</SupervisorTime>
+    <SequenceNumber>998</SequenceNumber>
+    <EventName>Card totals</EventName>
+    <CardsCount>0</CardsCount>
+    <MaxCardsCount>30,001</MaxCardsCount>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:47:03.217</SupervisorTime>
+    <SequenceNumber>1000</SequenceNumber>
+    <EventName>TEST CASH DISPENSER - EXIT</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:48:22.747</SupervisorTime>
+    <SequenceNumber>1002</SequenceNumber>
+    <EventName>EXIT SUPERVISOR-TEST DEVICES</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:49:09.983</SupervisorTime>
+    <SequenceNumber>1010</SequenceNumber>
+    <EventName>SUPERVISOR EXIT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>09:49:10.013</SupervisorTime>
+    <SequenceNumber>1013</SequenceNumber>
+    <EventName>GoInService</EventName>
+  </Supervisor>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:22:01</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********7413-001</Line00>
+      <Line02>REF1992 11/25/26 10:22 $0.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>INQUIRY CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:22:01</Time>
+    <TransactionTimeStamp>11/25/2026 10:22:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <CardNumber>654321#########7413</CardNumber>
+    <PAN>654321#########7413</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>1992</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <CardTaken/>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:22:58</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********7413-001</Line00>
+      <Line02>REF1993 11/25/26 10:23 $60.00</Line02>
+      <Line03>WITHDRAWAL CHEQUING</Line03>
+      <Line04>0100020802650610000</Line04>
+    </HostData>
+    <TransactionName>FastCash_Withdrawal</TransactionName>
+    <TermSeq>1993</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>10:23:03</Time>
+    <TransactionTimeStamp>11/25/2026 10:23:03 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########7413</CardNumber>
+    <PAN>654321#########7413</PAN>
+    <AID>A0000004391010</AID>
+    <TermID>AN1234</TermID>
+    <AccountType>CHECKING</AccountType>
+    <WithdrawalAmount>60 CAD</WithdrawalAmount>
+    <AmountDispensed>60 CAD</AmountDispensed>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <ResponseCode>060</ResponseCode>
+    <BillsDispensedInfo>
+      <Cassete1>3 x  20CAD</Cassete1>
+    </BillsDispensedInfo>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>10:24:06.050</DeviceEventTime>
+    <CashAmount>40.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>1</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>0</CheckAmount>
+        <Codeline>
+        </Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125102401f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125102401r001.tif</RearImage>
+        <RejectReason>InvalidItem</RejectReason>
+        <CourtesyAmount>0</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>-1</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>10:24:13.347</DeviceEventTime>
+    <SequenceNumber>1106</SequenceNumber>
+    <EventName>MixedMediaDeposit-EscrowChecksReturned</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 0</TotalChequeAmount>
+    <NumberOfCheques>1</NumberOfCheques>
+    <NumberOfCash>2</NumberOfCash>
+    <TotalCashAmount>40</TotalCashAmount>
+    <Cheques>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>InvalidItem</RefuseReason>
+        <Codeline/>
+        <XFSIdentifier>1</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125102401f001.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>-1</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125102401r001.tif</RearImageFilename>
+        <Currency/>
+        <ChequeNumber>1</ChequeNumber>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>-1</CourtesyAmount>
+        <ChequeValidity>Invalid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+    </Cheques>
+  </DeviceEvent>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>10:24:57.227</DeviceEventTime>
+    <CashAmount>60.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>0</NumberOfCheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:25:09</HostTime>
+      <TermID>AN1234</TermID>
+      <LineLI>60.00 3118 1994 1125 654321*********7413</LineLI>
+      <Line00>654321*********7413-001</Line00>
+      <Line02>REF1994 11/25/26 10:25 $60.00</Line02>
+      <Line03>DEPOSIT CHEQUING</Line03>
+      <Line04>0100020802650610000</Line04>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:25:22</Time>
+    <TransactionTimeStamp>11/25/2026 10:25:22 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########7413</CardNumber>
+    <PAN>654321#########7413</PAN>
+    <AccountType>CHECKING</AccountType>
+    <TermSeq>1994</TermSeq>
+    <DepositAmount>60</DepositAmount>
+    <TotalCashAmount>60</TotalCashAmount>
+    <AmountAuthorised>60</AmountAuthorised>
+    <ResponseCode>061</ResponseCode>
+    <AID>A0000004391010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <MixedMediaBreakdown>
+      <TotalCashAmount>60 CAD</TotalCashAmount>
+      <NumberOfCash>3</NumberOfCash>
+      <TotalChequeAmount>CAD 0</TotalChequeAmount>
+      <TotalMixedMediaAmount>60</TotalMixedMediaAmount>
+      <TotalCashNotes>
+        <Notes>3 x 20CAD = 60</Notes>
+      </TotalCashNotes>
+      <RetractedCashNotes/>
+      <LatestCashNotes/>
+      <ReturnableCashNotes/>
+    </MixedMediaBreakdown>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>Unknown</SessionSupplierType>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>ConsumerDevice</SessionSupplierType>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:37:09</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF1995 11/25/26 10:37</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0230000044160610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>1995</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>10:37:09</Time>
+    <TransactionTimeStamp>11/25/2026 10:37:09 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:37:36</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF1996 11/25/26 10:37</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0230000044160610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>1996</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>10:37:36</Time>
+    <TransactionTimeStamp>11/25/2026 10:37:36 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:38:28</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF1997 11/25/26 10:38</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0230000044160610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>1997</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>10:38:28</Time>
+    <TransactionTimeStamp>11/25/2026 10:38:28 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>False</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <DisputeStatus>104</DisputeStatus>
+    <ResponseCode>104</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <CardTaken/>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:39:02</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF1998 11/25/26 10:39 $20.00</Line02>
+      <Line03>WITHDRAWAL CHEQUING</Line03>
+      <Line04>0230000044160610000</Line04>
+    </HostData>
+    <TransactionName>Withdrawal</TransactionName>
+    <TermSeq>1998</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>10:39:03</Time>
+    <TransactionTimeStamp>11/25/2026 10:39:03 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AID>A0000004391010</AID>
+    <TermID>AN1234</TermID>
+    <AccountType>CHECKING</AccountType>
+    <WithdrawalAmount>20 CAD</WithdrawalAmount>
+    <AmountDispensed>20 CAD</AmountDispensed>
+    <ReceiptRequested>False</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <ResponseCode>060</ResponseCode>
+    <BillsDispensedInfo>
+      <Cassete1>1 x  20CAD</Cassete1>
+    </BillsDispensedInfo>
+    <Transaction-End/>
+  </Trans>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:40:30</Time>
+    <TransactionTimeStamp>11/25/2026 10:40:29 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <CardNumber>451234######2096</CardNumber>
+    <PAN>451234######2096</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>1998</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:41:23</Time>
+    <TransactionTimeStamp>11/25/2026 10:41:23 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <CardNumber>451234######2096</CardNumber>
+    <PAN>451234######2096</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>1998</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:42:05</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>451234******2096-000</Line00>
+      <Line02>REF1999 11/25/26 10:42 $0.00</Line02>
+      <Line03>DEC 7074 UNABLE TO PROCESS</Line03>
+      <Line04>INQUIRY CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:42:05</Time>
+    <TransactionTimeStamp>11/25/2026 10:42:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>UnauthorisedAccount</AuthorisationState>
+    <DisputeStatus>2033_cancel</DisputeStatus>
+    <ResponseCode>2033_cancel</ResponseCode>
+    <CardNumber>451234######2096</CardNumber>
+    <PAN>451234######2096</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>1999</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:43:02</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>451234******2096-000</Line00>
+      <Line02>REF2000 11/25/26 10:43 $0.00</Line02>
+      <Line03>DEC 7074 UNABLE TO PROCESS</Line03>
+      <Line04>INQUIRY CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:43:02</Time>
+    <TransactionTimeStamp>11/25/2026 10:43:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>UnauthorisedAccount</AuthorisationState>
+    <DisputeStatus>2033_cancel</DisputeStatus>
+    <ResponseCode>2033_cancel</ResponseCode>
+    <CardNumber>451234######2096</CardNumber>
+    <PAN>451234######2096</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>2000</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <TermID>AN1234</TermID>
+    <TransactionName>Withdrawal</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:43:29</Time>
+    <TransactionTimeStamp>11/25/2026 10:43:29 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>FeeRequired</AuthorisationState>
+    <TotalFee>2</TotalFee>
+    <Fee>
+      <ID>surcharge</ID>
+      <Amount>2.00</Amount>
+    </Fee>
+    <DisputeStatus>118</DisputeStatus>
+    <ResponseCode>118</ResponseCode>
+    <Amount>20</Amount>
+    <CardNumber>451234######2096</CardNumber>
+    <PAN>451234######2096</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>2001</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <HostDenial/>
+    <CardTaken/>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:43:55</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>451234******2096-000</Line00>
+      <Line02>REF2001 11/25/26 10:43 $20.00</Line02>
+      <Line03>FEE $2.00</Line03>
+      <Line04>WITHDRAWAL CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TransactionName>Withdrawal</TransactionName>
+    <TermSeq>2001</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>10:43:56</Time>
+    <TransactionTimeStamp>11/25/2026 10:43:56 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>451234######2096</CardNumber>
+    <PAN>451234######2096</PAN>
+    <AID>A0000002771010</AID>
+    <TermID>AN1234</TermID>
+    <AccountType>CHECKING</AccountType>
+    <WithdrawalAmount>20 CAD</WithdrawalAmount>
+    <AmountDispensed>20 CAD</AmountDispensed>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <ResponseCode>060</ResponseCode>
+    <BillsDispensedInfo>
+      <Cassete1>1 x  20CAD</Cassete1>
+    </BillsDispensedInfo>
+    <Transaction-End/>
+  </Trans>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>StandardCard</SessionSupplierType>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:45:54</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********9285-001</Line00>
+      <Line02>REF2002 11/25/26 10:46 $0.00</Line02>
+      <Line03>DEC 5051 EXPIRED CARD</Line03>
+      <Line04>INQUIRY CHEQUING</Line04>
+      <Line05>0170000075910610000</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:45:54</Time>
+    <TransactionTimeStamp>11/25/2026 10:46:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std100_Cancel</DisputeStatus>
+    <ResponseCode>std100_Cancel</ResponseCode>
+    <CardNumber>654321#########9285</CardNumber>
+    <PAN>654321#########9285</PAN>
+    <AID>A0000004391010</AID>
+    <TermSeq>2002</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <SessionSupplier>CardSession</SessionSupplier>
+  <SessionSupplierType>Card</SessionSupplierType>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <TermID>AN1234</TermID>
+    <TransactionName>Withdrawal</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:51:46</Time>
+    <TransactionTimeStamp>11/25/2026 10:51:45 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>FeeRequired</AuthorisationState>
+    <TotalFee>2</TotalFee>
+    <Fee>
+      <ID>surcharge</ID>
+      <Amount>2.00</Amount>
+    </Fee>
+    <DisputeStatus>118</DisputeStatus>
+    <ResponseCode>118</ResponseCode>
+    <Amount>20</Amount>
+    <CardNumber>451234######2096</CardNumber>
+    <PAN>451234######2096</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>2003</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <CardTaken/>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:53:21</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2004 11/25/26 10:53 $150.00</Line02>
+      <Line03>WITHDRAWAL CHEQUING</Line03>
+      <Line04>0230000044160610000</Line04>
+    </HostData>
+    <TransactionName>Withdrawal</TransactionName>
+    <TermSeq>2004</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>10:53:21</Time>
+    <TransactionTimeStamp>11/25/2026 10:53:21 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AID>A0000004391010</AID>
+    <TermID>AN1234</TermID>
+    <AccountType>CHECKING</AccountType>
+    <WithdrawalAmount>150 CAD</WithdrawalAmount>
+    <AmountDispensed>150 CAD</AmountDispensed>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <ResponseCode>060</ResponseCode>
+    <BillsDispensedInfo>
+      <Cassete2>1 x  50CAD</Cassete2>
+      <Cassete3>1 x  100CAD</Cassete3>
+    </BillsDispensedInfo>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <CardTaken/>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:54:10</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2005 11/25/26 10:54 $60.00</Line02>
+      <Line03>WITHDRAWAL CHEQUING</Line03>
+      <Line04>0230000044160610000</Line04>
+    </HostData>
+    <Tran>
+      <TranName>FastCash_Withdrawal-Reversed</TranName>
+      <TermID>AN1234</TermID>
+      <Date>11/25/2026</Date>
+      <Time>10:54:59</Time>
+      <TransactionTimeStamp>11/25/2026 10:54:59 AM</TransactionTimeStamp>
+    </Tran>
+    <TransactionName>FastCash_Withdrawal</TransactionName>
+    <TermSeq>2005</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>10:54:59</Time>
+    <TransactionTimeStamp>11/25/2026 10:54:59 AM</TransactionTimeStamp>
+    <TransactionResult>CashNotTakenAndRetractSuccessful</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AID>A0000004391010</AID>
+    <TermID>AN1234</TermID>
+    <AccountType>CHECKING</AccountType>
+    <WithdrawalAmount>60 CAD</WithdrawalAmount>
+    <AmountDispensed>60 CAD</AmountDispensed>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <ResponseCode>
+    </ResponseCode>
+    <RetractedCashNotes>
+      <Cassete1>3 x  20CAD</Cassete1>
+    </RetractedCashNotes>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>10:57:01.560</DeviceEventTime>
+    <CashAmount>150.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>1</NumberOfCheques>
+    <CheckAmount>50.00</CheckAmount>
+    <NumberOfCheques>1</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>50</CheckAmount>
+        <Codeline>c009c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125105656f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125105656r001.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>50</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>55</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>10:57:40</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2006 11/25/26 10:57 $155.00</Line02>
+      <Line03>DEC 3056 INVALID TRAN OR ACCOUNT</Line03>
+      <Line04>DEPOSIT SAVING</Line04>
+      <Line05>SAVING</Line05>
+    </HostData>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>10:57:40</Time>
+    <TransactionTimeStamp>11/25/2026 10:57:00 AM</TransactionTimeStamp>
+    <TransactionTime>10:57:40.600</TransactionTime>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>UnauthorisedAccount</AuthorisationState>
+    <AccountType>SAVINGS</AccountType>
+    <AID>A0000004391010</AID>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <DisputeStatus>2033_TrqNotPermitted</DisputeStatus>
+    <ResponseCode>2033_TrqNotPermitted</ResponseCode>
+    <TermSeq>2006</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>10:57:44.617</DeviceEventTime>
+    <SequenceNumber>1458</SequenceNumber>
+    <EventName>MixedMediaDeposit-EscrowChecksReturned</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 5</TotalChequeAmount>
+    <NumberOfCheques>1</NumberOfCheques>
+    <NumberOfCash>2</NumberOfCash>
+    <TotalCashAmount>150</TotalCashAmount>
+    <Cheques>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <ConsumerEnteredAmount>5</ConsumerEnteredAmount>
+        <Codeline>c009c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>1</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125105656f001.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>55</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125105656r001.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>5</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>50</CourtesyAmount>
+        <ChequeNumber>1</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+    </Cheques>
+  </DeviceEvent>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:00:43.610</DeviceEventTime>
+    <CashAmount>20.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>0</NumberOfCheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:00:51</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>451234******2096-000</Line00>
+      <Line02>REF2007 11/25/26 11:01 $20.00</Line02>
+      <Line03>DEC 7074 UNABLE TO PROCESS</Line03>
+      <Line04>DEPOSIT CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:00:51</Time>
+    <TransactionTimeStamp>11/25/2026 11:01:00 AM</TransactionTimeStamp>
+    <TransactionTime>11:00:51.677</TransactionTime>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>UnauthorisedAccount</AuthorisationState>
+    <AccountType>CHECKING</AccountType>
+    <AID>A0000002771010</AID>
+    <CardNumber>451234######2096</CardNumber>
+    <PAN>451234######2096</PAN>
+    <DisputeStatus>2033_cancel</DisputeStatus>
+    <ResponseCode>2033_cancel</ResponseCode>
+    <TermSeq>2007</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:00:55.683</DeviceEventTime>
+    <SequenceNumber>1494</SequenceNumber>
+    <EventName>MixedMediaDeposit-EscrowChecksReturned</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 0</TotalChequeAmount>
+    <NumberOfCheques>0</NumberOfCheques>
+    <NumberOfCash>1</NumberOfCash>
+    <TotalCashAmount>20</TotalCashAmount>
+  </DeviceEvent>
+  <CardEjected/>
+  <CardTaken/>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>Unknown</SessionSupplierType>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:03:11</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********9285-001</Line00>
+      <Line02>REF2008 11/25/26 11:03 $0.00</Line02>
+      <Line03>DEC 5051 EXPIRED CARD</Line03>
+      <Line04>INQUIRY CHEQUING</Line04>
+      <Line05>0170000075910610000</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:03:11</Time>
+    <TransactionTimeStamp>11/25/2026 11:03:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std100_Cancel</DisputeStatus>
+    <ResponseCode>std100_Cancel</ResponseCode>
+    <CardNumber>654321#########9285</CardNumber>
+    <PAN>654321#########9285</PAN>
+    <AID>A0000004391010</AID>
+    <TermSeq>2008</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>
+  <CardInserted/>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>
+    </SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:04:02</HostTime>
+      <Line00>451401******9223-000</Line00>
+      <Line02>REF2009 11/25/26 11:04 $0.00</Line02>
+      <Line03>DEC 7074 UNABLE TO PROCESS</Line03>
+      <Line04>INQUIRY CREDIT CARD</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:04:02</Time>
+    <TransactionTimeStamp>11/25/2026 11:04:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>UnauthorisedAccount</AuthorisationState>
+    <DisputeStatus>2033_cancel</DisputeStatus>
+    <ResponseCode>2033_cancel</ResponseCode>
+    <CardNumber>451401######9223</CardNumber>
+    <PAN>451401######9223</PAN>
+    <AID>A0000000031010</AID>
+    <TermSeq>2009</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <SessionSupplier>CardSession</SessionSupplier>
+  <SessionSupplierType>Card</SessionSupplierType>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:07:52.667</DeviceEventTime>
+    <NumberOfCheques>1</NumberOfCheques>
+    <CheckAmount>5.00</CheckAmount>
+    <NumberOfCheques>1</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>5</CheckAmount>
+        <Codeline>c010c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420********0749f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420********0749r001.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>5</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>95</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:08:04</HostTime>
+      <TermID>AN1234</TermID>
+      <LineLI>5.00 3118 2010 1125 654321*********0297</LineLI>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2010 11/25/26 11:08 $5.00</Line02>
+      <Line03>DEPOSIT CHEQUING</Line03>
+      <Line04>0230000044160610000</Line04>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:08:16</Time>
+    <TransactionTimeStamp>11/25/2026 11:08:16 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AccountType>CHECKING</AccountType>
+    <TermSeq>2010</TermSeq>
+    <DepositAmount>5</DepositAmount>
+    <TotalCashAmount>
+    </TotalCashAmount>
+    <AmountAuthorised>5</AmountAuthorised>
+    <ResponseCode>061</ResponseCode>
+    <AID>A0000004391010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <MixedMediaBreakdown>
+      <TotalChequeAmount>CAD 5</TotalChequeAmount>
+      <TotalMixedMediaAmount>5</TotalMixedMediaAmount>
+      <NumberOfCheques>1</NumberOfCheques>
+      <ChequeBreakdown>
+        <Cheque>
+          <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+          <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420********0749f001.tif</FrontImageFilename>
+          <Codeline>c010c d37980-809d ##########16c</Codeline>
+          <XFSIdentifier>1</XFSIdentifier>
+          <CourtesyAmountConfidenceLevel>95</CourtesyAmountConfidenceLevel>
+          <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420********0749r001.tif</RearImageFilename>
+          <Currency/>
+          <ChequeAmount>5</ChequeAmount>
+          <LegalAmount>-1</LegalAmount>
+          <CourtesyAmount>5</CourtesyAmount>
+          <ChequeNumber>1</ChequeNumber>
+          <ChequeValidity>Valid</ChequeValidity>
+          <ChequeDisputeReference>0</ChequeDisputeReference>
+        </Cheque>
+      </ChequeBreakdown>
+      <TotalCashNotes/>
+      <RetractedCashNotes/>
+      <LatestCashNotes/>
+      <ReturnableCashNotes/>
+    </MixedMediaBreakdown>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:09:56</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2011 11/25/26 11:10 $60.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>WITHDRAWAL CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>FastCash_Withdrawal</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:09:56</Time>
+    <TransactionTimeStamp>11/25/2026 11:10:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <Amount>60</Amount>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>2011</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:12:05.400</DeviceEventTime>
+    <CashAmount>20.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>1</NumberOfCheques>
+    <CheckAmount>7.89</CheckAmount>
+    <NumberOfCheques>1</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>7.89</CheckAmount>
+        <Codeline>c010c d28920-809d ##########65c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111202f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111202r001.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>7.89</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>95</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:12:32</HostTime>
+      <TermID>AN1234</TermID>
+      <LineLI>27.89 3118 2012 1125 654321*********7413</LineLI>
+      <Line00>654321*********7413-001</Line00>
+      <Line02>REF2012 11/25/26 11:12 $27.89</Line02>
+      <Line03>DEPOSIT CHEQUING</Line03>
+      <Line04>0100020802650610000</Line04>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:12:46</Time>
+    <TransactionTimeStamp>11/25/2026 11:12:46 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########7413</CardNumber>
+    <PAN>654321#########7413</PAN>
+    <AccountType>CHECKING</AccountType>
+    <TermSeq>2012</TermSeq>
+    <DepositAmount>27.89</DepositAmount>
+    <TotalCashAmount>20</TotalCashAmount>
+    <AmountAuthorised>27.89</AmountAuthorised>
+    <ResponseCode>061</ResponseCode>
+    <AID>A0000004391010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <MixedMediaBreakdown>
+      <TotalCashAmount>20 CAD</TotalCashAmount>
+      <NumberOfCash>1</NumberOfCash>
+      <TotalChequeAmount>CAD 7.89</TotalChequeAmount>
+      <TotalMixedMediaAmount>27.89</TotalMixedMediaAmount>
+      <NumberOfCheques>1</NumberOfCheques>
+      <ChequeBreakdown>
+        <Cheque>
+          <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+          <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111202f001.tif</FrontImageFilename>
+          <Codeline>c010c d28920-809d ##########65c</Codeline>
+          <XFSIdentifier>1</XFSIdentifier>
+          <CourtesyAmountConfidenceLevel>95</CourtesyAmountConfidenceLevel>
+          <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111202r001.tif</RearImageFilename>
+          <Currency/>
+          <ChequeAmount>7.89</ChequeAmount>
+          <LegalAmount>-1</LegalAmount>
+          <CourtesyAmount>7.89</CourtesyAmount>
+          <ChequeNumber>1</ChequeNumber>
+          <ChequeValidity>Valid</ChequeValidity>
+          <ChequeDisputeReference>0</ChequeDisputeReference>
+        </Cheque>
+      </ChequeBreakdown>
+      <TotalCashNotes>
+        <Notes>1 x 20CAD = 20</Notes>
+      </TotalCashNotes>
+      <RetractedCashNotes/>
+      <LatestCashNotes/>
+      <ReturnableCashNotes/>
+    </MixedMediaBreakdown>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <SessionSupplier>CardSession</SessionSupplier>
+  <SessionSupplierType>Card</SessionSupplierType>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:16:07.050</DeviceEventTime>
+    <SequenceNumber>1680</SequenceNumber>
+    <EventName>MixedMediaDeposit-CheckFailedScanRejected</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 0</TotalChequeAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>InvalidItem</RefuseReason>
+        <Codeline/>
+        <XFSIdentifier>1</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111602f001.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>-1</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111602r001.tif</RearImageFilename>
+        <Currency/>
+        <ChequeNumber>1</ChequeNumber>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>-1</CourtesyAmount>
+        <ChequeValidity>Invalid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <Codeline/>
+        <XFSIdentifier>0</XFSIdentifier>
+        <CourtesyAmountConfidenceLevel>-1</CourtesyAmountConfidenceLevel>
+        <RefuseReason>TooShort</RefuseReason>
+        <Currency/>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>-1</CourtesyAmount>
+        <ChequeNumber>2</ChequeNumber>
+        <ChequeValidity>Invalid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+    </Cheques>
+  </DeviceEvent>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:16:18.627</DeviceEventTime>
+    <SequenceNumber>1687</SequenceNumber>
+    <EventName>MixedMediaDeposit-CheckFailedScanRejected</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 0</TotalChequeAmount>
+    <NumberOfCheques>1</NumberOfCheques>
+    <Cheques>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>InvalidItem</RefuseReason>
+        <Codeline/>
+        <XFSIdentifier>1</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111602f001.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>-1</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111602r001.tif</RearImageFilename>
+        <Currency/>
+        <ChequeNumber>1</ChequeNumber>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>-1</CourtesyAmount>
+        <ChequeValidity>Invalid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+    </Cheques>
+  </DeviceEvent>
+  <CardEjected/>
+  <CardTaken/>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>StandardCard</SessionSupplierType>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:18:17.460</DeviceEventTime>
+    <NumberOfCheques>2</NumberOfCheques>
+    <CheckAmount>15.00</CheckAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>10</CheckAmount>
+        <Codeline>c011c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111813f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111813r001.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>10</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>98</CourtesyAmountConfidenceLevel>
+      </Check>
+      <Check>
+        <ItemId>2</ItemId>
+        <CheckAmount>5</CheckAmount>
+        <Codeline>c012c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111814f002.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111814r002.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>5</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>77</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:20:29.367</DeviceEventTime>
+    <SequenceNumber>1725</SequenceNumber>
+    <EventName>MixedMediaDeposit-EscrowChecksReturned</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 15</TotalChequeAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <Codeline>c011c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>1</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111813f001.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>98</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111813r001.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>10</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>10</CourtesyAmount>
+        <ChequeNumber>1</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <Codeline>c012c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>2</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111814f002.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>77</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125111814r002.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>5</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>5</CourtesyAmount>
+        <ChequeNumber>2</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+    </Cheques>
+  </DeviceEvent>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>StandardCard</SessionSupplierType>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:25:53</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********7413-001</Line00>
+      <Line02>REF2013 11/25/26 11:26</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0100020802650610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2013</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>11:25:53</Time>
+    <TransactionTimeStamp>11/25/2026 11:25:53 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########7413</CardNumber>
+    <PAN>654321#########7413</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:26:14</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********7413-001</Line00>
+      <Line02>REF2014 11/25/26 11:26 $0.00</Line02>
+      <Line03>DEC 3056 INVALID TRAN OR ACCOUNT</Line03>
+      <Line04>INQUIRY SAVING</Line04>
+      <Line05>SAVING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:26:15</Time>
+    <TransactionTimeStamp>11/25/2026 11:26:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>UnauthorisedAccount</AuthorisationState>
+    <DisputeStatus>2033_TrqNotPermitted</DisputeStatus>
+    <ResponseCode>2033_TrqNotPermitted</ResponseCode>
+    <CardNumber>654321#########7413</CardNumber>
+    <PAN>654321#########7413</PAN>
+    <AID>A0000004391010</AID>
+    <TermSeq>2014</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:28:34.527</DeviceEventTime>
+    <NumberOfCheques>2</NumberOfCheques>
+    <CheckAmount>15.00</CheckAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>5</CheckAmount>
+        <Codeline>c012c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125112830f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125112830r001.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>5</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>100</CourtesyAmountConfidenceLevel>
+      </Check>
+      <Check>
+        <ItemId>2</ItemId>
+        <CheckAmount>10</CheckAmount>
+        <Codeline>c011c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125112831f002.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125112831r002.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>10</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>100</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:29:50</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2015 11/25/26 11:30 $555.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>DEPOSIT CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:29:50</Time>
+    <TransactionTimeStamp>11/25/2026 11:30:00 AM</TransactionTimeStamp>
+    <TransactionTime>11:29:50.510</TransactionTime>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <AccountType>CHECKING</AccountType>
+    <AID>A0000002771010</AID>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <TermSeq>2015</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:29:54.440</DeviceEventTime>
+    <SequenceNumber>1798</SequenceNumber>
+    <EventName>MixedMediaDeposit-EscrowChecksReturned</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 555</TotalChequeAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <Codeline>c012c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>1</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125112830f001.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>100</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125112830r001.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>5</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>5</CourtesyAmount>
+        <ChequeNumber>1</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <ConsumerEnteredAmount>550</ConsumerEnteredAmount>
+        <Codeline>c011c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>2</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125112831f002.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>100</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125112831r002.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>550</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>10</CourtesyAmount>
+        <ChequeNumber>2</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+    </Cheques>
+  </DeviceEvent>  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:31:15.827</DeviceEventTime>
+    <NumberOfCheques>2</NumberOfCheques>
+    <CheckAmount>15.00</CheckAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>10</CheckAmount>
+        <Codeline>c011c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113111f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113111r001.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>10</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>94</CourtesyAmountConfidenceLevel>
+      </Check>
+      <Check>
+        <ItemId>2</ItemId>
+        <CheckAmount>5</CheckAmount>
+        <Codeline>c012c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113112f002.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113112r002.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>5</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>99</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:31:36</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2016 11/25/26 11:31 $1005.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>DEPOSIT CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:31:36</Time>
+    <TransactionTimeStamp>11/25/2026 11:31:00 AM</TransactionTimeStamp>
+    <TransactionTime>11:31:36.737</TransactionTime>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <AccountType>CHECKING</AccountType>
+    <AID>A0000002771010</AID>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <TermSeq>2016</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:31:40.770</DeviceEventTime>
+    <SequenceNumber>1832</SequenceNumber>
+    <EventName>MixedMediaDeposit-EscrowChecksReturned</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 1005</TotalChequeAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <ConsumerEnteredAmount>1000</ConsumerEnteredAmount>
+        <Codeline>c011c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>1</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113111f001.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>94</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113111r001.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>1000</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>10</CourtesyAmount>
+        <ChequeNumber>1</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <Codeline>c012c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>2</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113112f002.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>99</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113112r002.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>5</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>5</CourtesyAmount>
+        <ChequeNumber>2</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+    </Cheques>
+  </DeviceEvent>  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:32:55.467</DeviceEventTime>
+    <NumberOfCheques>2</NumberOfCheques>
+    <CheckAmount>15.00</CheckAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>5</CheckAmount>
+        <Codeline>c012c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113251f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113251r001.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>5</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>97</CourtesyAmountConfidenceLevel>
+      </Check>
+      <Check>
+        <ItemId>2</ItemId>
+        <CheckAmount>10</CheckAmount>
+        <Codeline>c011c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113252f002.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113252r002.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>10</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>100</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:33:18</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2017 11/25/26 11:33 $15.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>DEPOSIT CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:33:18</Time>
+    <TransactionTimeStamp>11/25/2026 11:33:00 AM</TransactionTimeStamp>
+    <TransactionTime>11:33:18.130</TransactionTime>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <AccountType>CHECKING</AccountType>
+    <AID>A0000002771010</AID>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <TermSeq>2017</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <DeviceEvent>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:33:22.177</DeviceEventTime>
+    <SequenceNumber>1866</SequenceNumber>
+    <EventName>MixedMediaDeposit-EscrowChecksReturned</EventName>
+    <TermID>AN1234</TermID>
+    <TotalChequeAmount>CAD 15</TotalChequeAmount>
+    <NumberOfCheques>2</NumberOfCheques>
+    <Cheques>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <Codeline>c012c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>1</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113251f001.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>97</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113251r001.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>5</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>5</CourtesyAmount>
+        <ChequeNumber>1</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+      <Cheque>
+        <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+        <RefuseReason>None</RefuseReason>
+        <Codeline>c011c d37980-809d ##########16c</Codeline>
+        <XFSIdentifier>2</XFSIdentifier>
+        <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113252f002.tif</FrontImageFilename>
+        <CourtesyAmountConfidenceLevel>100</CourtesyAmountConfidenceLevel>
+        <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125113252r002.tif</RearImageFilename>
+        <Currency/>
+        <ChequeAmount>10</ChequeAmount>
+        <LegalAmount>-1</LegalAmount>
+        <CourtesyAmount>10</CourtesyAmount>
+        <ChequeNumber>2</ChequeNumber>
+        <ChequeValidity>Valid</ChequeValidity>
+        <ChequeDisputeReference>0</ChequeDisputeReference>
+      </Cheque>
+    </Cheques>
+  </DeviceEvent>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>StandardCard</SessionSupplierType>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:35:44</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2018 11/25/26 11:36</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0170000075910610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2018</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>11:35:45</Time>
+    <TransactionTimeStamp>11/25/2026 11:35:45 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <HostData>
+    <HostDate>11/25/2026</HostDate>
+    <HostTime>11:36:16</HostTime>
+    <TermID>AN1234</TermID>
+    <Line00>654321*********0363-001</Line00>
+    <Line02>11/25/26 11:36 REF NO:2019</Line02>
+    <Line03>PIN CHANGE</Line03>
+  </HostData>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:36:55</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2020 11/25/26 11:37</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0170000075910610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2020</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>11:36:55</Time>
+    <TransactionTimeStamp>11/25/2026 11:36:55 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:37:16</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>363-122</Line00>
+      <Line02>REF2021 11/25/26 11:37 $0.00</Line02>
+      <Line03>DEC 3057 TRANSACTION NOT ALLOWED</Line03>
+      <Line04>MINI STMT CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>ministatement1</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:37:16</Time>
+    <TransactionTimeStamp>11/25/2026 11:37:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>UnauthorisedAccount</AuthorisationState>
+    <DisputeStatus>2033_TrqNotPermitted</DisputeStatus>
+    <ResponseCode>2033_TrqNotPermitted</ResponseCode>
+    <CardNumber>654321#########0363</CardNumber>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <PAN>654321#########0363</PAN>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:37:37</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2022 11/25/26 11:37</Line02>
+      <Line03>INQUIRY SAVING</Line03>
+      <Line04>0170000075910620000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2022</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>11:37:37</Time>
+    <TransactionTimeStamp>11/25/2026 11:37:37 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>SAVINGS</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>11:38:22.057</DeviceEventTime>
+    <CashAmount>20.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>0</NumberOfCheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:38:33</HostTime>
+      <TermID>AN1234</TermID>
+      <LineLI>20.00 3118 2023 1125 654321*********0363</LineLI>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2023 11/25/26 11:38 $20.00</Line02>
+      <Line03>DEPOSIT CHEQUING</Line03>
+      <Line04>0170000075910610000</Line04>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>11:38:38</Time>
+    <TransactionTimeStamp>11/25/2026 11:38:38 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AccountType>CHECKING</AccountType>
+    <TermSeq>2023</TermSeq>
+    <DepositAmount>20</DepositAmount>
+    <TotalCashAmount>20</TotalCashAmount>
+    <AmountAuthorised>20</AmountAuthorised>
+    <ResponseCode>061</ResponseCode>
+    <AID>A0000004391010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <MixedMediaBreakdown>
+      <TotalCashAmount>20 CAD</TotalCashAmount>
+      <NumberOfCash>1</NumberOfCash>
+      <TotalChequeAmount>CAD 0</TotalChequeAmount>
+      <TotalMixedMediaAmount>20</TotalMixedMediaAmount>
+      <TotalCashNotes>
+        <Notes>1 x 20CAD = 20</Notes>
+      </TotalCashNotes>
+      <RetractedCashNotes/>
+      <LatestCashNotes/>
+      <ReturnableCashNotes/>
+    </MixedMediaBreakdown>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:39:19</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2024 11/25/26 11:39 $10.00</Line02>
+      <Line03>TRANSFER CHEQUING SAVING</Line03>
+      <Line04>0170000075910610000 0170000075910620000</Line04>
+    </HostData>
+    <TermSeq>2024</TermSeq>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <SourceAccount>CHECKING</SourceAccount>
+    <DestinationAccount>VIRTUAL_PRIMARY</DestinationAccount>
+    <TransactionName>TransferTX</TransactionName>
+    <TransactionResult>Success</TransactionResult>
+    <Date>11/25/2026</Date>
+    <Time>11:39:20</Time>
+    <TransactionTimeStamp>11/25/2026 11:39:20 AM</TransactionTimeStamp>
+    <ResponseCode>061</ResponseCode>
+    <Amount>10 CAD</Amount>
+    <AmountAuthorised>10 CAD</AmountAuthorised>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:39:40</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2025 11/25/26 11:39</Line02>
+      <Line03>INQUIRY SAVING</Line03>
+      <Line04>0170000075910620000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2025</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>11:39:41</Time>
+    <TransactionTimeStamp>11/25/2026 11:39:41 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>SAVINGS</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:40:01</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2026 11/25/26 11:40</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0170000075910610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2026</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>11:40:01</Time>
+    <TransactionTimeStamp>11/25/2026 11:40:01 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:41:44</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2027 11/25/26 11:42 $10.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>TRANSFER SAVING CHEQUING</Line04>
+      <Line05>SAVING CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>TransferTX</TransactionName>
+    <SourceAccount>SAVINGS</SourceAccount>
+    <DestinationAccount>VIRTUAL_PRIMARY</DestinationAccount>
+    <Date>11/25/2026</Date>
+    <Time>11:41:44</Time>
+    <TransactionTimeStamp>11/25/2026 11:42:00 AM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <Amount>10</Amount>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000002771010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <TermSeq>2027</TermSeq>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:42:38</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2028 11/25/26 11:42 $10.00</Line02>
+      <Line03>TRANSFER SAVING CHEQUING</Line03>
+      <Line04>0170000075910620000 0170000075910610000</Line04>
+    </HostData>
+    <TermSeq>2028</TermSeq>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <SourceAccount>SAVINGS</SourceAccount>
+    <DestinationAccount>VIRTUAL_PRIMARY</DestinationAccount>
+    <TransactionName>TransferTX</TransactionName>
+    <TransactionResult>Success</TransactionResult>
+    <Date>11/25/2026</Date>
+    <Time>11:42:38</Time>
+    <TransactionTimeStamp>11/25/2026 11:42:38 AM</TransactionTimeStamp>
+    <ResponseCode>061</ResponseCode>
+    <Amount>10 CAD</Amount>
+    <AmountAuthorised>10 CAD</AmountAuthorised>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:42:58</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2029 11/25/26 11:43</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0170000075910610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2029</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>11:42:58</Time>
+    <TransactionTimeStamp>11/25/2026 11:42:58 AM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <CardTaken/>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>11:43:34</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0363-001</Line00>
+      <Line02>REF2030 11/25/26 11:43 $20.00</Line02>
+      <Line03>WITHDRAWAL CHEQUING</Line03>
+      <Line04>0170000075910610000</Line04>
+    </HostData>
+    <TransactionName>Withdrawal</TransactionName>
+    <TermSeq>2030</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>11:43:36</Time>
+    <TransactionTimeStamp>11/25/2026 11:43:36 AM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0363</CardNumber>
+    <PAN>654321#########0363</PAN>
+    <AID>A0000004391010</AID>
+    <TermID>AN1234</TermID>
+    <AccountType>CHECKING</AccountType>
+    <WithdrawalAmount>20 CAD</WithdrawalAmount>
+    <AmountDispensed>20 CAD</AmountDispensed>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <ResponseCode>060</ResponseCode>
+    <BillsDispensedInfo>
+      <Cassete1>1 x  20CAD</Cassete1>
+    </BillsDispensedInfo>
+    <Transaction-End/>
+  </Trans>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>12:24:44.717</SupervisorTime>
+    <SequenceNumber>2082</SequenceNumber>
+    <EventName>SUPERVISOR ENTRY</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>12:26:25.590</SupervisorTime>
+    <SequenceNumber>2088</SequenceNumber>
+    <EventName>ENTER HOST SETTLEMENT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>12:26:25.620</SupervisorTime>
+    <SequenceNumber>2090</SequenceNumber>
+    <EventName>VERIFY PIN ON HOST SETTLEMENT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>12:27:05.427</SupervisorTime>
+    <SequenceNumber>2095</SequenceNumber>
+    <EventName>EXIT HOST SETTLEMENT</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>12:27:14.587</SupervisorTime>
+    <SequenceNumber>2099</SequenceNumber>
+    <EventName>TEST CASH DISPENSER - EXIT</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>12:29:14.513</SupervisorTime>
+    <SequenceNumber>2101</SequenceNumber>
+    <EventName>EXIT SUPERVISOR-TEST DEVICES</EventName>
+  </Supervisor>  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>12:31:43.547</SupervisorTime>
+    <SequenceNumber>2109</SequenceNumber>
+    <EventName>SUPERVISOR EXIT</EventName>
+  </Supervisor>
+  <Supervisor>
+    <TermID>AN1234</TermID>
+    <SupervisorDate>11-25-2026</SupervisorDate>
+    <SupervisorTime>12:31:43.580</SupervisorTime>
+    <SequenceNumber>2112</SequenceNumber>
+    <EventName>GoInService</EventName>
+  </Supervisor>  <CardInserted/>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>13:32:38.407</DeviceEventTime>
+    <CashAmount>100.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>0</NumberOfCheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>13:32:49</HostTime>
+      <TermID>AN1234</TermID>
+      <LineLI>100.00 3118 2031 1125 581353******7264</LineLI>
+      <Line00>581353******7264-000</Line00>
+      <Line02>REF2031 11/25/26 13:33 $100.00</Line02>
+      <Line03>DEPOSIT CHEQUING</Line03>
+      <Line04>CHEQUING</Line04>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>13:33:01</Time>
+    <TransactionTimeStamp>11/25/2026 01:33:01 PM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>581353######7264</CardNumber>
+    <PAN>581353######7264</PAN>
+    <AccountType>CHECKING</AccountType>
+    <TermSeq>2031</TermSeq>
+    <DepositAmount>100</DepositAmount>
+    <TotalCashAmount>100</TotalCashAmount>
+    <AmountAuthorised>100</AmountAuthorised>
+    <ResponseCode>061</ResponseCode>
+    <AID>A0000004391010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <MixedMediaBreakdown>
+      <TotalCashAmount>100 CAD</TotalCashAmount>
+      <NumberOfCash>1</NumberOfCash>
+      <TotalChequeAmount>CAD 0</TotalChequeAmount>
+      <TotalMixedMediaAmount>100</TotalMixedMediaAmount>
+      <TotalCashNotes>
+        <Notes>1 x 100CAD = 100</Notes>
+      </TotalCashNotes>
+      <RetractedCashNotes/>
+      <LatestCashNotes/>
+      <ReturnableCashNotes/>
+    </MixedMediaBreakdown>
+    <Transaction-End/>
+  </Trans>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>13:33:35.310</DeviceEventTime>
+    <NumberOfCheques>1</NumberOfCheques>
+    <CheckAmount>5.00</CheckAmount>
+    <NumberOfCheques>1</NumberOfCheques>
+    <Cheques>
+      <Check>
+        <ItemId>1</ItemId>
+        <CheckAmount>5</CheckAmount>
+        <Codeline>c009c d37980-809d ##########16c</Codeline>
+        <FrontImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125133332f001.tif</FrontImage>
+        <RearImage>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125133332r001.tif</RearImage>
+        <RejectReason>None</RejectReason>
+        <CourtesyAmount>5</CourtesyAmount>
+        <CourtesyAmountConfidenceLevel>84</CourtesyAmountConfidenceLevel>
+      </Check>
+    </Cheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>13:33:47</HostTime>
+      <TermID>AN1234</TermID>
+      <LineLI>5.00 3118 2032 1125 581353******7264</LineLI>
+      <Line00>581353******7264-000</Line00>
+      <Line02>REF2032 11/25/26 13:34 $5.00</Line02>
+      <Line03>DEPOSIT CHEQUING</Line03>
+      <Line04>CHEQUING</Line04>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>13:33:53</Time>
+    <TransactionTimeStamp>11/25/2026 01:33:53 PM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>581353######7264</CardNumber>
+    <PAN>581353######7264</PAN>
+    <AccountType>CHECKING</AccountType>
+    <TermSeq>2032</TermSeq>
+    <DepositAmount>5</DepositAmount>
+    <TotalCashAmount>
+    </TotalCashAmount>
+    <AmountAuthorised>5</AmountAuthorised>
+    <ResponseCode>061</ResponseCode>
+    <AID>A0000004391010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <MixedMediaBreakdown>
+      <TotalChequeAmount>CAD 5</TotalChequeAmount>
+      <TotalMixedMediaAmount>5</TotalMixedMediaAmount>
+      <NumberOfCheques>1</NumberOfCheques>
+      <ChequeBreakdown>
+        <Cheque>
+          <LegalAmountConfidenceLevel>-1</LegalAmountConfidenceLevel>
+          <FrontImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125133332f001.tif</FrontImageFilename>
+          <Codeline>c009c d37980-809d ##########16c</Codeline>
+          <XFSIdentifier>1</XFSIdentifier>
+          <CourtesyAmountConfidenceLevel>84</CourtesyAmountConfidenceLevel>
+          <RearImageFilename>C:\Program Files (x86)\NCR\Activate Enterprise\Images\TempChequeImages\CHQNCR-AN123420261125133332r001.tif</RearImageFilename>
+          <Currency/>
+          <ChequeAmount>5</ChequeAmount>
+          <LegalAmount>-1</LegalAmount>
+          <CourtesyAmount>5</CourtesyAmount>
+          <ChequeNumber>1</ChequeNumber>
+          <ChequeValidity>Valid</ChequeValidity>
+          <ChequeDisputeReference>0</ChequeDisputeReference>
+        </Cheque>
+      </ChequeBreakdown>
+      <TotalCashNotes/>
+      <RetractedCashNotes/>
+      <LatestCashNotes/>
+      <ReturnableCashNotes/>
+    </MixedMediaBreakdown>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>StandardCard</SessionSupplierType>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:11:19</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********0297-001</Line00>
+      <Line02>REF2033 11/25/26 14:12</Line02>
+      <Line03>INQUIRY CHEQUING</Line03>
+      <Line04>0230000044160610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2033</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>14:11:20</Time>
+    <TransactionTimeStamp>11/25/2026 02:11:20 PM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########0297</CardNumber>
+    <PAN>654321#########0297</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <DisputeStatus>061</DisputeStatus>
+    <ResponseCode>061</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <SessionSupplier>CardSession</SessionSupplier>
+  <SessionSupplierType>Card</SessionSupplierType>
+  <CardEjected/>
+  <CardTaken/>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:43:50</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********2484-001</Line00>
+      <Line02>REF2034 11/25/26 14:44 $20.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>WITHDRAWAL CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>Withdrawal</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>14:43:50</Time>
+    <TransactionTimeStamp>11/25/2026 02:44:00 PM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <Amount>20</Amount>
+    <CardNumber>654321#########2484</CardNumber>
+    <PAN>654321#########2484</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>2034</TermSeq>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <CardTaken/>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:44:39</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********2484-001</Line00>
+      <Line02>REF2035 11/25/26 14:45 $20.00</Line02>
+      <Line03>WITHDRAWAL CHEQUING</Line03>
+      <Line04>2250023661100610000</Line04>
+    </HostData>
+    <TransactionName>Withdrawal</TransactionName>
+    <TermSeq>2035</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>14:44:40</Time>
+    <TransactionTimeStamp>11/25/2026 02:44:40 PM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########2484</CardNumber>
+    <PAN>654321#########2484</PAN>
+    <AID>A0000004391010</AID>
+    <TermID>AN1234</TermID>
+    <AccountType>CHECKING</AccountType>
+    <WithdrawalAmount>20 CAD</WithdrawalAmount>
+    <AmountDispensed>20 CAD</AmountDispensed>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <ResponseCode>060</ResponseCode>
+    <BillsDispensedInfo>
+      <Cassete1>1 x  20CAD</Cassete1>
+    </BillsDispensedInfo>
+    <Transaction-End/>
+  </Trans>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:45:29</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********7538-001</Line00>
+      <Line02>REF2036 11/25/26 14:46 $20.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>WITHDRAWAL CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>Withdrawal</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>14:45:29</Time>
+    <TransactionTimeStamp>11/25/2026 02:45:28 PM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <Amount>20</Amount>
+    <CardNumber>654321#########7538</CardNumber>
+    <PAN>654321#########7538</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>2036</TermSeq>
+    <ReceiptRequested>False</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <CardTaken/>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:46:30</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********7538-001</Line00>
+      <Line02>REF2037 11/25/26 14:47 $20.00</Line02>
+      <Line03>WITHDRAWAL CHEQUING</Line03>
+      <Line04>224002*********0000</Line04>
+    </HostData>
+    <TransactionName>Withdrawal</TransactionName>
+    <TermSeq>2037</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>14:46:32</Time>
+    <TransactionTimeStamp>11/25/2026 02:46:32 PM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########7538</CardNumber>
+    <PAN>654321#########7538</PAN>
+    <AID>A0000004391010</AID>
+    <TermID>AN1234</TermID>
+    <AccountType>CHECKING</AccountType>
+    <WithdrawalAmount>20 CAD</WithdrawalAmount>
+    <AmountDispensed>20 CAD</AmountDispensed>
+    <ReceiptRequested>False</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <ResponseCode>060</ResponseCode>
+    <BillsDispensedInfo>
+      <Cassete1>1 x  20CAD</Cassete1>
+    </BillsDispensedInfo>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:47:06</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********1896-001</Line00>
+      <Line02>REF2038 11/25/26 14:48 $0.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>INQUIRY CHEQUING</Line04>
+      <Line05>CHEQUING</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>BalanceTX</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>14:47:06</Time>
+    <TransactionTimeStamp>11/25/2026 02:47:06 PM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <CardNumber>654321#########1896</CardNumber>
+    <PAN>654321#########1896</PAN>
+    <AID>A0000002771010</AID>
+    <TermSeq>2038</TermSeq>
+    <ReceiptRequested>False</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <CardInserted/>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:47:37</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********1896-001</Line00>
+      <Line02>REF2039 11/25/26 14:48</Line02>
+      <Line03>SOLDE CHEQUE</Line03>
+      <Line04>2270000146540610000</Line04>
+    </HostData>
+    <TransactionName>BalanceTX</TransactionName>
+    <TermSeq>2039</TermSeq>
+    <Date>11/25/2026</Date>
+    <Time>14:47:37</Time>
+    <TransactionTimeStamp>11/25/2026 02:47:37 PM</TransactionTimeStamp>
+    <TermID>AN1234</TermID>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########1896</CardNumber>
+    <PAN>654321#########1896</PAN>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <TransactionResult>Success</TransactionResult>
+    <ReceiptRequested>False</ReceiptRequested>
+    <ReceiptPosition>NotDelivered</ReceiptPosition>
+    <DisputeStatus>104</DisputeStatus>
+    <ResponseCode>104</ResponseCode>
+    <Transaction-End/>
+  </Trans>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:47:53</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>896-122</Line00>
+      <Line02>REF2040 11/25/26 14:48 $0.00</Line02>
+      <Line03>DEC 3057 TRANS. NON DISPONIBLE</Line03>
+      <Line04>MINI STMT CHEQUE</Line04>
+      <Line05>CHEQUE</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>ministatement1</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>14:47:53</Time>
+    <TransactionTimeStamp>11/25/2026 02:48:00 PM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>UnauthorisedAccount</AuthorisationState>
+    <DisputeStatus>2033_TrqNotPermitted</DisputeStatus>
+    <ResponseCode>2033_TrqNotPermitted</ResponseCode>
+    <CardNumber>654321#########1896</CardNumber>
+    <AID>A0000004391010</AID>
+    <AccountType>CHECKING</AccountType>
+    <PAN>654321#########1896</PAN>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>14:49:31.397</DeviceEventTime>
+    <CashAmount>100.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>0</NumberOfCheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:49:38</HostTime>
+      <TermID>AN1234</TermID>
+      <LineLI>100.00 3118 2041 1125 654321*********9706</LineLI>
+      <Line00>654321*********9706-001</Line00>
+      <Line02>REF2041 11/25/26 14:50 $100.00</Line02>
+      <Line03>DEPOSIT CHEQUING</Line03>
+      <Line04>2180000101320610000</Line04>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>14:49:45</Time>
+    <TransactionTimeStamp>11/25/2026 02:49:45 PM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########9706</CardNumber>
+    <PAN>654321#########9706</PAN>
+    <AccountType>CHECKING</AccountType>
+    <TermSeq>2041</TermSeq>
+    <DepositAmount>100</DepositAmount>
+    <TotalCashAmount>100</TotalCashAmount>
+    <AmountAuthorised>100</AmountAuthorised>
+    <ResponseCode>061</ResponseCode>
+    <AID>A0000004391010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <MixedMediaBreakdown>
+      <TotalCashAmount>100 CAD</TotalCashAmount>
+      <NumberOfCash>2</NumberOfCash>
+      <TotalChequeAmount>CAD 0</TotalChequeAmount>
+      <TotalMixedMediaAmount>100</TotalMixedMediaAmount>
+      <TotalCashNotes>
+        <Notes>2 x 50CAD = 100</Notes>
+      </TotalCashNotes>
+      <RetractedCashNotes/>
+      <LatestCashNotes/>
+      <ReturnableCashNotes/>
+    </MixedMediaBreakdown>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <CardInserted/>
+  <DeviceEvent>
+    <EventName>MixedMediaDeposit-ItemScanComplete</EventName>
+    <TermID>AN1234</TermID>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>14:51:41.797</DeviceEventTime>
+    <CashAmount>20.00</CashAmount>
+    <Cash/>
+    <NumberOfCheques>0</NumberOfCheques>
+  </DeviceEvent>
+  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>CardSession</SessionSupplier>
+    <SessionSupplierType>Card</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:51:49</HostTime>
+      <TermID>AN1234</TermID>
+      <LineLI>20.00 3118 2042 1125 654321*********2484</LineLI>
+      <Line00>654321*********2484-001</Line00>
+      <Line02>REF2042 11/25/26 14:52 $20.00</Line02>
+      <Line03>DEPOSIT CHEQUING</Line03>
+      <Line04>2250023661100610000</Line04>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>MixedMediaDeposit</TransactionName>
+    <Date>11/25/2026</Date>
+    <Time>14:52:01</Time>
+    <TransactionTimeStamp>11/25/2026 02:52:01 PM</TransactionTimeStamp>
+    <TransactionResult>Success</TransactionResult>
+    <AuthorisationState>Successful</AuthorisationState>
+    <CardNumber>654321#########2484</CardNumber>
+    <PAN>654321#########2484</PAN>
+    <AccountType>CHECKING</AccountType>
+    <TermSeq>2042</TermSeq>
+    <DepositAmount>20</DepositAmount>
+    <TotalCashAmount>20</TotalCashAmount>
+    <AmountAuthorised>20</AmountAuthorised>
+    <ResponseCode>061</ResponseCode>
+    <AID>A0000004391010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <MixedMediaBreakdown>
+      <TotalCashAmount>20 CAD</TotalCashAmount>
+      <NumberOfCash>1</NumberOfCash>
+      <TotalChequeAmount>CAD 0</TotalChequeAmount>
+      <TotalMixedMediaAmount>20</TotalMixedMediaAmount>
+      <TotalCashNotes>
+        <Notes>1 x 20CAD = 20</Notes>
+      </TotalCashNotes>
+      <RetractedCashNotes/>
+      <LatestCashNotes/>
+      <ReturnableCashNotes/>
+    </MixedMediaBreakdown>
+    <Transaction-End/>
+  </Trans>
+  <CardEjected/>
+  <CardTaken/>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>Unknown</SessionSupplierType>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>ConsumerDevice</SessionSupplierType>
+  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>ConsumerDevice</SessionSupplierType>  <SessionSupplier>ContactlessSession</SessionSupplier>
+  <SessionSupplierType>ConsumerDevice</SessionSupplierType>  <Trans>
+    <Transaction-Started/>
+    <SessionSupplier>ContactlessSession</SessionSupplier>
+    <SessionSupplierType>StandardCard</SessionSupplierType>
+    <HostData>
+      <HostDate>11/25/2026</HostDate>
+      <HostTime>14:59:40</HostTime>
+      <TermID>AN1234</TermID>
+      <Line00>654321*********7413-001</Line00>
+      <Line02>REF2043 11/25/26 15:00 $1.00</Line02>
+      <Line03>DEC 3055 PLEASE INSERT CARD</Line03>
+      <Line04>PAYMENT CHEQUING EBP-OTHER</Line04>
+      <Line05>CHEQUING EBP-OTHER</Line05>
+    </HostData>
+    <TermID>AN1234</TermID>
+    <TransactionName>ElectronicPayment</TransactionName>
+    <SourceAccount>CHECKING</SourceAccount>
+    <DestinationAccount>VIRTUAL_PRIMARY</DestinationAccount>
+    <Date>11/25/2026</Date>
+    <Time>14:59:40</Time>
+    <TransactionTimeStamp>11/25/2026 03:00:00 PM</TransactionTimeStamp>
+    <TransactionResult>HostDenial</TransactionResult>
+    <AuthorisationState>ContactBank</AuthorisationState>
+    <DisputeStatus>std6070</DisputeStatus>
+    <ResponseCode>std6070</ResponseCode>
+    <Amount>1</Amount>
+    <CardNumber>654321#########7413</CardNumber>
+    <PAN>654321#########7413</PAN>
+    <AID>A0000002771010</AID>
+    <ReceiptRequested>True</ReceiptRequested>
+    <ReceiptPosition>Delivered</ReceiptPosition>
+    <TermSeq>2043</TermSeq>
+    <HostDenial/>
+    <Transaction-End/>
+  </Trans>  <BootUp>
+    <EventName>Bootup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>15:30:44</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </BootUp>
+  <PowerUp>
+    <EventName>Powerup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>15:31:02</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </PowerUp>  <CardInserted/>
+  <SessionSupplier>CardSession</SessionSupplier>
+  <SessionSupplierType>Card</SessionSupplierType>
+  <CardEjected/>
+  <CardTaken/>
+  <CardInserted/>
+  <SessionSupplier>CardSession</SessionSupplier>
+  <SessionSupplierType>Card</SessionSupplierType>
+  <CardEjected/>
+  <CardTaken/>  <BootUp>
+    <EventName>Bootup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>16:19:53</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </BootUp>  <PowerUp>
+    <EventName>Powerup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>16:20:17</DeviceEventTime>
+    <TermID>
+    </TermID>
+  </PowerUp>  <BootUp>
+    <EventName>Bootup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>16:55:26</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </BootUp>
+  <PowerUp>
+    <EventName>Powerup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>16:55:47</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </PowerUp>  <BootUp>
+    <EventName>Bootup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>17:25:42</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </BootUp>
+  <PowerUp>
+    <EventName>Powerup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>17:26:04</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </PowerUp>  <BootUp>
+    <EventName>Bootup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>19:28:05</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </BootUp>
+  <PowerUp>
+    <EventName>Powerup</EventName>
+    <DeviceEventDate>11-25-2026</DeviceEventDate>
+    <DeviceEventTime>19:28:27</DeviceEventTime>
+    <TermID>AN1234</TermID>
+  </PowerUp>
